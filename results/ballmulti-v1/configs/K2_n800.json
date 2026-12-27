@@ -1,0 +1,19 @@
+{
+ "K": 2,
+ "n": 800,
+ "N": 1600,
+ "format": "family k: n lines tangent to the unit sphere at latitude a_k, longitudes phi_k + 2 pi m / n, direction = north tangent rotated east by psi_k (float64 values are exact binary numbers)",
+ "a": [
+  -0.1926572433875622,
+  0.21171305352547187
+ ],
+ "psi": [
+  0.1307469379624848,
+  0.13209167195257218
+ ],
+ "phi": [
+  -0.025406584503051565,
+  0.031596858515851756
+ ],
+ "tau_hp": "0.00397668866410128411644730858434"
+}

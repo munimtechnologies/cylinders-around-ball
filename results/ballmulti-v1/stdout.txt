@@ -1,0 +1,66 @@
+===== setup-01-pip: pip install -r requirements.txt
+Collecting numpy>=1.26 (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy>=1.11 (from -r requirements.txt (line 2))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting mpmath>=1.3 (from -r requirements.txt (line 3))
+  Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 46.4 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 50.2 MB/s eta 0:00:00
+Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 567.8/567.8 kB 13.7 MB/s eta 0:00:00
+Installing collected packages: numpy, mpmath, scipy
+Successfully installed mpmath-1.4.1 numpy-2.5.5 scipy-1.18.1
+
+===== run-01-python: python multiring.py --out-dir /out --workers 2
+[      5s] G1 tests True
+[      6s] controls {"ring_mp_N200_err": 0.0, "ring_mp_N200_ok": true, "ring_float_N200_ok": true, "ring_mp_N1600_err": 6.869840543908847e-51, "ring_mp_N1600_ok": true, "ring_float_N1600_ok": true, "twisted_ring_mp_err": 1.2528584578557167e-51, "twisted_ring_mp_ok": true, "twisted_ring_rational_lines_ok": true, "certifier_accepts_twisted_ring_ok": true, "certifier_rejects_too_high_ok": true}
+[      6s] local model -1+1 0.0004958841663531954
+[     21s] partA K=2 span=4 density 1.000000
+[     36s] partA K=2 span=8 density 1.000000
+[     51s] partA K=2 span=16 density 1.000000
+[    101s] partA K=3 span=4 density 1.455213
+[    152s] partA K=3 span=8 density 1.497066
+[    202s] partA K=3 span=16 density 1.499730
+[    254s] partA K=4 span=4 density 1.760102
+[    304s] partA K=4 span=8 density 1.980402
+[    355s] partA K=4 span=16 density 1.998731
+[    407s] partA K=5 span=4 density 1.701732
+[    458s] partA K=5 span=8 density 2.191929
+[    511s] partA K=5 span=16 density 2.365091
+[    563s] partA K=6 span=4 density 1.518670
+[    615s] partA K=6 span=8 density 2.184794
+[    667s] partA K=6 span=16 density 2.272602
+[    718s] partA K=7 span=4 density 1.405403
+[    771s] partA K=7 span=8 density 1.968863
+[    823s] partA K=7 span=16 density 2.129141
+[    874s] partA K=8 span=4 density 1.067575
+[    924s] partA K=8 span=8 density 1.719599
+[    974s] partA K=8 span=16 density 1.937866
+[    981s] partB K=2 n=50 N=100 ratio_hp 1.0544301637754794 cert 1.0544301532311777 record True
+[   1001s] partB K=3 n=50 N=150 ratio_hp 1.4118926037418467 cert 1.4118925896229206 record True
+[   1043s] partB K=4 n=50 N=200 ratio_hp 1.5453226313972876 cert 1.5453226159440612 record True
+[   1120s] partB K=5 n=50 N=250 ratio_hp 1.3991007669750481 cert 1.3991007529840405 record True
+[   1126s] partB K=2 n=100 N=200 ratio_hp 1.054566342607122 cert 1.0545663320614584 record True
+[   1147s] partB K=3 n=100 N=300 ratio_hp 1.413876950277929 cert 1.4138769361391594 record True
+[   1192s] partB K=4 n=100 N=400 ratio_hp 1.6037876361955812 cert 1.6037876201577048 record True
+[   1272s] partB K=5 n=100 N=500 ratio_hp 1.6799244714645998 cert 1.6799244546653551 record True
+[   1280s] partB K=2 n=200 N=400 ratio_hp 1.0422240559747182 cert 1.0422240455524778 record True
+[   1304s] partB K=3 n=200 N=600 ratio_hp 1.41768447965699 cert 1.4176844654801453 record True
+[   1354s] partB K=4 n=200 N=800 ratio_hp 1.7196430857291045 cert 1.7196430685326738 record True
+[   1446s] partB K=5 n=200 N=1000 ratio_hp 1.6764401528064856 cert 1.676440136042084 record True
+[   1455s] partB K=2 n=400 N=800 ratio_hp 1.0183827913795935 cert 1.0183827811957658 record True
+[   1484s] partB K=3 n=400 N=1200 ratio_hp 1.4350411510435108 cert 1.4350411366930993 record True
+[   1541s] partB K=4 n=400 N=1600 ratio_hp 1.4835859906538846 cert 1.4835859758180248 record True
+[   1649s] partB K=5 n=400 N=2000 ratio_hp 1.8576628098449488 cert 1.8576627912683206 record True
+[   1664s] partB K=2 n=800 N=1600 ratio_hp 1.0126554528467602 cert 1.0126554427202057 record True
+[   1704s] partB K=3 n=800 N=2400 ratio_hp 1.4627561294011917 cert 1.4627561147736303 record True
+[   1787s] partB K=4 n=800 N=3200 ratio_hp 1.3511706066840479 cert 1.3511705931723417 record True
+[   1935s] partB K=5 n=800 N=4000 ratio_hp 1.9910629854315034 cert 1.9910629655208736 record True
+[   1962s] partB K=2 n=1600 N=3200 ratio_hp 1.0323881148007914 cert 1.0323881044769103 record True
+[   2006s] partB K=3 n=1600 N=4800 ratio_hp 1.466927900171224 cert None record None
+[   2103s] partB K=4 n=1600 N=6400 ratio_hp 1.6540472700910884 cert None record None
+[   2282s] partB K=5 n=1600 N=8000 ratio_hp 2.010607610399132 cert None record None
+[   2282s] VERDICT MULTIRING_BEATS_RING records [100, 150, 200, 200, 250, 300, 400, 400, 500, 600, 800, 800, 1000, 1200, 1600, 1600, 2000, 2400, 3200, 3200, 4000] {"P1_scaled_model": true, "P2_constant_gain_certified": true, "P2_best_K34_cert_ratio": 1.4627561147736303, "P2_records_all_K3plus_n200plus": true, "P3_two_rings_no_constant_gain": true, "P4_K4_ratio_rises_with_N": false, "P4_spearman": -0.08571428571428572}

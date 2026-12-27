@@ -1,0 +1,26 @@
+test_certifier_random_config (test_multiring.TestExact.test_certifier_random_config) ... ok
+test_certifier_twisted_ring (test_multiring.TestExact.test_certifier_twisted_ring) ... ok
+test_exact_distance_hand_case (test_multiring.TestExact.test_exact_distance_hand_case) ... ok
+test_floor_dec (test_multiring.TestExact.test_floor_dec) ... ok
+test_rational_lines_exactly_tangent (test_multiring.TestExact.test_rational_lines_exactly_tangent) ... ok
+test_mapper_roundtrip_shapes (test_multiring.TestGeometry.test_mapper_roundtrip_shapes) ... ok
+test_mp_vs_float (test_multiring.TestGeometry.test_mp_vs_float) ... ok
+test_parallel_ring (test_multiring.TestGeometry.test_parallel_ring) ... ok
+test_symmetric_vs_bruteforce (test_multiring.TestGeometry.test_symmetric_vs_bruteforce) ... ok
+test_tangent_unit (test_multiring.TestGeometry.test_tangent_unit) ... ok
+test_twisted_ring_closed_form (test_multiring.TestGeometry.test_twisted_ring_closed_form) ... ok
+test_published_lower (test_multiring.TestGrading.test_published_lower) ... ok
+test_spearman (test_multiring.TestGrading.test_spearman) ... ok
+test_same_position_different_slope_collides (test_multiring.TestScaledModel.test_same_position_different_slope_collides) ... ok
+test_search_reaches_zigzag (test_multiring.TestScaledModel.test_search_reaches_zigzag) ... ok
+test_two_columns_never_beat_ring (test_multiring.TestScaledModel.test_two_columns_never_beat_ring) ... ok
+test_unit_scale (test_multiring.TestScaledModel.test_unit_scale) ... ok
+test_zigzag_density (test_multiring.TestScaledModel.test_zigzag_density) ... ok
+test_zigzag_triangle_areas (test_multiring.TestScaledModel.test_zigzag_triangle_areas) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 4.368s
+
+OK
+
+tests exit 0
