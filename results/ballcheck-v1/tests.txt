@@ -1,0 +1,17 @@
+test_chunking_covers_all_pairs (test_verify_rows.TestCheckPairs.test_chunking_covers_all_pairs) ... ok
+test_twisted_ring_threshold (test_verify_rows.TestCheckPairs.test_twisted_ring_threshold) ... ok
+test_against_float_formula (test_verify_rows.TestDistances.test_against_float_formula) ... ok
+test_intersecting (test_verify_rows.TestDistances.test_intersecting) ... ok
+test_parallel_opposite (test_verify_rows.TestDistances.test_parallel_opposite) ... ok
+test_scaled_rows_same_distance (test_verify_rows.TestDistances.test_scaled_rows_same_distance) ... ok
+test_skew_opposite (test_verify_rows.TestDistances.test_skew_opposite) ... ok
+test_parse (test_verify_rows.TestRows.test_parse) ... ok
+test_row_ok (test_verify_rows.TestRows.test_row_ok) ... ok
+test_tau (test_verify_rows.TestRows.test_tau) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.031s
+
+OK
+
+tests exit 0

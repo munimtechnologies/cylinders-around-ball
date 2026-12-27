@@ -1,0 +1,47 @@
+===== setup-01-python: python --version
+Python 3.12.15
+
+===== run-01-python: python verify_rows.py --out-dir /out --workers 4 --wait-minutes 240 --cache-dir /data/rows
+[      2s] tests True
+[      2s] ball9 N5 N 5 ok True fail 0 R_min 1.45289941688 claim 1.452899416 ctl True 
+[      2s] ball9 N6 N 6 ok True fail 0 R_min 1.09307031075 claim 1.093070310 ctl True 
+[      2s] ball9 N7 N 7 ok True fail 0 R_min 0.846934683208 claim 0.846934683 ctl True 
+[      3s] ball9 N8 N 8 ok True fail 0 R_min 0.706674467994 claim 0.706674467 ctl True 
+[      3s] ball9 N9 N 9 ok True fail 0 R_min 0.611963064696 claim 0.611963064 ctl True 
+[      3s] ball9 N10 N 10 ok True fail 0 R_min 0.545153895815 claim 0.545153895 ctl True 
+[      3s] ball9 N11 N 11 ok True fail 0 R_min 0.494428475109 claim 0.494428475 ctl True 
+[      3s] ball9 N12 N 12 ok True fail 0 R_min 0.462475210223 claim 0.462475210 ctl True 
+[      3s] balltrend N13 N 13 ok True fail 0 R_min 0.397590609301 claim 0.397590609 ctl True 
+[      3s] balltrend N14 N 14 ok True fail 0 R_min 0.36751441866 claim 0.367514418 ctl True 
+[      3s] balltrend N15 N 15 ok True fail 0 R_min 0.351357506807 claim 0.351357506 ctl True 
+[      4s] balltrend N16 N 16 ok True fail 0 R_min 0.32123305645 claim 0.321233056 ctl True 
+[      4s] balltrend N17 N 17 ok True fail 0 R_min 0.302641435941 claim 0.302641435 ctl True 
+[      4s] balltrend N18 N 18 ok True fail 0 R_min 0.285846867298 claim 0.285846867 ctl True 
+[      4s] balltrend N19 N 19 ok True fail 0 R_min 0.267944927151 claim 0.267944927 ctl True 
+[      4s] balltrend N20 N 20 ok True fail 0 R_min 0.25822413375 claim 0.258224133 ctl True 
+[      4s] balltrend N21 N 21 ok True fail 0 R_min 0.243882335073 claim 0.243882335 ctl True 
+[      5s] balltrend N22 N 22 ok True fail 0 R_min 0.231461180595 claim 0.231461180 ctl True 
+[      5s] balltrend N23 N 23 ok True fail 0 R_min 0.219912098157 claim 0.219912098 ctl True 
+[      5s] balltrend N24 N 24 ok True fail 0 R_min 0.211789474515 claim 0.211789474 ctl True 
+[      5s] ballmulti K2 N100 N 100 ok True fail 0 R_min 0.0342608211159 claim 0.034260820761529 ctl True 
+[      7s] ballmulti K3 N150 N 150 ok True fail 0 R_min 0.0304716755641 claim 0.030471675250070 ctl True 
+[      9s] ballmulti K4 N200 N 200 ok True fail 0 R_min 0.0248777504393 claim 0.024877750184348 ctl True 
+[     10s] ballmulti K5 N250 N 250 ok True fail 0 R_min 0.0178962640566 claim 0.017896263874431 ctl True 
+[     13s] ballmulti K2 N200 N 200 ok True fail 0 R_min 0.0168441136208 claim 0.016844113449552 ctl True 
+[     15s] ballmulti K3 N300 N 300 ok True fail 0 R_min 0.0150285995192 claim 0.015028599366608 ctl True 
+[     18s] ballmulti K4 N400 N 400 ok True fail 0 R_min 0.012756804867 claim 0.012756804737845 ctl True 
+[     23s] ballmulti K5 N500 N 500 ok True fail 0 R_min 0.0106678791734 claim 0.010667879065538 ctl True 
+[     26s] ballmulti K2 N400 N 400 ok True fail 0 R_min 0.00825316577884 claim 0.008253165695626 ctl True 
+[     29s] ballmulti K3 N600 N 600 ok True fail 0 R_min 0.00747849125772 claim 0.007478491182383 ctl None 
+[     35s] ballmulti K4 N800 N 800 ok True fail 0 R_min 0.00679893597448 claim 0.006798935906035 ctl None 
+[     45s] ballmulti K5 N1000 N 1000 ok True fail 0 R_min 0.00529457697479 claim 0.005294576921571 ctl None 
+[     51s] ballmulti K2 N800 N 800 ok True fail 0 R_min 0.00401523752701 claim 0.004015237486702 ctl None 
+[     64s] ballmulti K3 N1200 N 1200 ok True fail 0 R_min 0.00377109669042 claim 0.003771096652566 ctl None 
+[     85s] ballmulti K4 N1600 N 1600 ok True fail 0 R_min 0.00292152472399 claim 0.002921524694696 ctl None 
+[    118s] ballmulti K5 N2000 N 2000 ok True fail 0 R_min 0.00292654961892 claim 0.002926549589590 ctl None 
+[    136s] ballmulti K2 N1600 N 1600 ok True fail 0 R_min 0.00199230572184 claim 0.001992305701877 ctl None 
+[    176s] ballmulti K3 N2400 N 2400 ok True fail 0 R_min 0.00191841657115 claim 0.001918416551930 ctl None 
+[    248s] ballmulti K4 N3200 N 3200 ok True fail 0 R_min 0.00132827060359 claim 0.001328270590290 ctl None 
+[    324s] ballmulti K2 N3200 N 3200 ok True fail 0 R_min 0.00101457297662 claim 0.001014572966465 ctl None 
+[    435s] ballmulti K5 N4000 N 4000 ok True fail 0 R_min 0.00156622644118 claim 0.001566226425497 ctl None 
+[    435s] STATUS ballcheck ALL_CONFIRMED ok 41/41 controls True
