@@ -1,0 +1,23 @@
+===== setup-01-pip: pip install -r requirements.txt
+Collecting numpy (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy (from -r requirements.txt (line 2))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 52.5 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 53.2 MB/s eta 0:00:00
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.5.5 scipy-1.18.1
+
+===== run-01-python: python tanlines.py --out-dir /out --workers 8
+[     11s] G1 tests True
+[    259s] N=5 starts 8558 best_s 1.4033681449909463 R_float 1.4528994331551757 R_cert 1.452899416 record False
+[    667s] N=6 starts 13456 best_s 1.0909090909090906 R_float 1.0930703308172531 R_cert 1.093070310 record False
+[    976s] N=7 starts 11204 best_s 0.8411176826533612 R_float 0.8469346997545765 R_cert 0.846934683 record False
+[   2616s] N=8 starts 16906 best_s 0.6857998980637202 R_float 0.7066744770855592 R_cert 0.706674467 record True
+[   3517s] N=10 starts 16622 best_s 0.4979144822436057 R_float 0.5451539048750217 R_cert 0.545153895 record True
+[  10725s] N=9 starts 182847 best_s 0.5765012471420999 R_float 0.6119630771741296 R_cert 0.611963064 record True
+[  11325s] N=11 starts 26087 best_s 0.4378412596992934 R_float 0.4944284854305312 R_cert 0.494428475 record True
+[  11945s] N=12 starts 13050 best_s 0.3999999001245978 R_float 0.4624752111347682 R_cert 0.462475210 record True
+[  11945s] VERDICT NINE_NOT_FOUND records [8, 9, 10, 11, 12] gates {"G1_tests": true, "G2_reach": true, "G2_failures": [], "G3_sound": true, "G3_failures": []}

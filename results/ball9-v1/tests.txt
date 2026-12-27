@@ -1,0 +1,20 @@
+test_hand_pairs (test_tanlines.TestExact.test_hand_pairs) ... ok
+test_invalid_rows (test_tanlines.TestExact.test_invalid_rows) ... ok
+test_ring_of_four (test_tanlines.TestExact.test_ring_of_four) ... ok
+test_thresholds (test_tanlines.TestExact.test_thresholds) ... ok
+test_batched_jacobian (test_tanlines.TestFloat.test_batched_jacobian) ... ok
+test_dist_matches_brute_force (test_tanlines.TestFloat.test_dist_matches_brute_force) ... ok
+test_frame (test_tanlines.TestFloat.test_frame) ... ok
+test_rationalize_roundtrip (test_tanlines.TestFloat.test_rationalize_roundtrip) ... ok
+test_ring_of_eight_parallel_branch (test_tanlines.TestFloat.test_ring_of_eight_parallel_branch) ... ok
+test_grade_rules (test_tanlines.TestSearch.test_grade_rules) ... ok
+test_maximin_never_beats_the_theorem_for_four (test_tanlines.TestSearch.test_maximin_never_beats_the_theorem_for_four) ... ok
+test_three_lines_bound (test_tanlines.TestSearch.test_three_lines_bound) ... ok
+test_worker_and_starts (test_tanlines.TestSearch.test_worker_and_starts) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.726s
+
+OK
+
+tests exit 0
