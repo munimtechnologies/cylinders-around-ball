@@ -1,0 +1,41 @@
+===== setup-01-pip: pip install -r requirements.txt
+Collecting numpy (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy (from -r requirements.txt (line 2))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 45.9 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 47.5 MB/s eta 0:00:00
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.5.5 scipy-1.18.1
+
+===== run-01-python: python run_trend.py --out-dir /out --workers 2
+[     21s] G1 tests True
+[    929s] N=6 starts 11016 seeds 0 best_s 1.0909090909090906 R_cert 1.093070322 record False
+[   2142s] N=8 starts 13721 seeds 0 best_s 0.6857998980637203 R_cert 0.706674468 record True
+[   3242s] N=13 starts 9382 seeds 0 best_s 0.32372207165788447 R_cert 0.397590609 record True
+[   4343s] N=14 starts 8242 seeds 6 best_s 0.28889829543687806 R_cert 0.367514418 record True
+[   5483s] N=15 starts 5588 seeds 6 best_s 0.2704070218519115 R_cert 0.351357505 record True
+[   6584s] N=16 starts 3418 seeds 6 best_s 0.23616185571132392 R_cert 0.320973298 record True
+[   7685s] N=17 starts 2826 seeds 6 best_s 0.21340559039871534 R_cert 0.300354961 record True
+[   8787s] N=18 starts 2163 seeds 6 best_s 0.1976734715280545 R_cert 0.285846867 record True
+[   9889s] N=19 starts 1781 seeds 6 best_s 0.17862834328198232 R_cert 0.267944927 record True
+[  10991s] N=20 starts 1609 seeds 6 best_s 0.16847589195853696 R_cert 0.258224133 record True
+[  12093s] N=21 starts 1444 seeds 6 best_s 0.15376663013474612 R_cert 0.243882335 record True
+[  13195s] N=22 starts 1176 seeds 6 best_s 0.141310652641036 R_cert 0.231461180 record True
+[  14297s] N=23 starts 983 seeds 6 best_s 0.12960342167245278 R_cert 0.219515712 record True
+[  15400s] N=24 starts 752 seeds 6 best_s 0.12218401955179453 R_cert 0.211789474 record True
+[  15432s] final N=13 R_lower 0.397590609 source search record True gain 0.1887
+[  15432s] final N=14 R_lower 0.367514418 source search record True gain 0.2077
+[  15432s] final N=15 R_lower 0.351357506 source drop_polish_from_16 record True gain 0.2505
+[  15432s] final N=16 R_lower 0.321233056 source drop_polish_from_17 record True gain 0.2462
+[  15432s] final N=17 R_lower 0.302641435 source drop_polish_from_18 record True gain 0.2644
+[  15432s] final N=18 R_lower 0.285846867 source search record True gain 0.2802
+[  15432s] final N=19 R_lower 0.267944927 source search record True gain 0.2839
+[  15432s] final N=20 R_lower 0.258224133 source search record True gain 0.3119
+[  15432s] final N=21 R_lower 0.243882335 source search record True gain 0.3155
+[  15432s] final N=22 R_lower 0.231461180 source search record True gain 0.3207
+[  15432s] final N=23 R_lower 0.219912098 source drop_polish_from_24 record True gain 0.3239
+[  15432s] final N=24 R_lower 0.211789474 source search record True gain 0.3390
+[  15432s] VERDICT TREND_GROWING records [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] trend {"category": "GROWING", "spearman": 0.993006993006993, "mean_gain_first4": 0.22331665326441563, "mean_gain_last4": 0.3247730196860937, "difference": 0.10145636642167805, "n_used": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]} gates {"G1_tests": true, "G2_controls": true, "G3_sound": true, "G3_failures": []}

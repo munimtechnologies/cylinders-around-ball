@@ -1,0 +1,31 @@
+test_hand_pairs (test_tanlines.TestExact.test_hand_pairs) ... ok
+test_invalid_rows (test_tanlines.TestExact.test_invalid_rows) ... ok
+test_ring_of_four (test_tanlines.TestExact.test_ring_of_four) ... ok
+test_thresholds (test_tanlines.TestExact.test_thresholds) ... ok
+test_batched_jacobian (test_tanlines.TestFloat.test_batched_jacobian) ... ok
+test_dist_matches_brute_force (test_tanlines.TestFloat.test_dist_matches_brute_force) ... ok
+test_frame (test_tanlines.TestFloat.test_frame) ... ok
+test_rationalize_roundtrip (test_tanlines.TestFloat.test_rationalize_roundtrip) ... ok
+test_ring_of_eight_parallel_branch (test_tanlines.TestFloat.test_ring_of_eight_parallel_branch) ... ok
+test_grade_rules (test_tanlines.TestSearch.test_grade_rules) ... ok
+test_maximin_never_beats_the_theorem_for_four (test_tanlines.TestSearch.test_maximin_never_beats_the_theorem_for_four) ... ok
+test_three_lines_bound (test_tanlines.TestSearch.test_three_lines_bound) ... ok
+test_worker_and_starts (test_tanlines.TestSearch.test_worker_and_starts) ... ok
+test_ring_formula_matches_glazyrin_table (test_trend.TestBounds.test_ring_formula_matches_glazyrin_table) ... ok
+test_ring_gain_is_zero (test_trend.TestBounds.test_ring_gain_is_zero) ... ok
+test_uppers (test_trend.TestBounds.test_uppers) ... ok
+test_drop_exact_never_lowers (test_trend.TestExactPasses.test_drop_exact_never_lowers) ... ok
+test_drop_polish (test_trend.TestExactPasses.test_drop_polish) ... ok
+test_final_entry_files (test_trend.TestExactPasses.test_final_entry_files) ... ok
+test_grow_seeds (test_trend.TestExactPasses.test_grow_seeds) ... ok
+test_seeded_search (test_trend.TestExactPasses.test_seeded_search) ... ok
+test_rules (test_trend.TestGrade.test_rules) ... ok
+test_categories (test_trend.TestTrend.test_categories) ... ok
+test_spearman (test_trend.TestTrend.test_spearman) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 19.071s
+
+OK
+
+tests exit 0
