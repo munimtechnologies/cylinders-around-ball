@@ -30,14 +30,23 @@ pair checked exactly.
   integer arithmetic (Lagrange identity and Sarrus determinant). Every claimed radius times 1.000001 was rejected.
   `results/ballcheck-v1/check.json`.
 
-## Asymptotics: proof draft (2026-12-27, unchecked)
+## Asymptotics: proof draft (unchecked)
 
 [multiring/PROOF.md](multiring/PROOF.md) gives a proof that **liminf N R_N >= 2 pi** (twice the ring) with four
 coaxial twisted rings in a zigzag. It rests on an exact closed form for the distance between two rotated tangent
 lines (Lemmas 1-2) and an exact sufficient condition for a pair of rings (Lemma 5). This is a draft that no human
-expert has checked. Job twistproof-v1 ([twistproof/PREREGISTRATION.md](twistproof/PREREGISTRATION.md)) tests every
-lemma and certifies the construction with interval arithmetic up to N = 4 x 10^12; its results will be added under
-`results/twistproof-v1/`. The draft says nothing about whether N R_N is bounded (Glazyrin's question).
+expert has checked.
+
+- **twistproof-v1 (graded 2026-12-28): UNVALIDATED.** mpmath has no `iv.atan`, so its interval arithmetic never ran.
+  In 60-digit arithmetic every lemma checked out, and the zigzag certified at every tested size from about 10^4 to
+  4 x 10^12 lines, at the predicted density. Grading also found that PROOF.md had wrongly excluded the five-column
+  configuration; Section 5 now states the conditional consequence (2.365 pi), which is not claimed.
+  [results/twistproof-v1/GRADING.md](results/twistproof-v1/GRADING.md)
+- **twistproof-v2 (pre-registered 2026-12-28, queued):** working interval certificates, brute force on certified
+  configurations, and a test aimed at breaking Proposition 6's second-window step with five and six rings.
+  [twistproof/v2/PREREGISTRATION.md](twistproof/v2/PREREGISTRATION.md)
+
+The draft says nothing about whether N R_N is bounded (Glazyrin's question).
 
 ## Studies
 
@@ -47,7 +56,8 @@ lemma and certifies the construction with interval arithmetic up to N = 4 x 10^1
 | **balltrend** | N = 13..24: certified lower bounds, and whether the gain over the ring grows with N | Graded: TREND_GROWING, 12 of 12 records. [trend/PREREGISTRATION.md](trend/PREREGISTRATION.md) |
 | **multiring** | Large N: do three or four coaxial twisted rings beat the ring by a constant factor, as a hand derivation predicts? | Graded: MULTIRING_BEATS_RING (P1, P2, P3 hold; P4 fails). [multiring/THEORY.md](multiring/THEORY.md), [multiring/PREREGISTRATION.md](multiring/PREREGISTRATION.md) |
 | **ballcheck** | Do all 41 certificates hold when re-checked by separate code? | ALL_CONFIRMED. `check/` |
-| **twistproof** | Do the lemmas of the proof draft hold, and does the zigzag certify for N up to 4 x 10^12? | Pre-registered, queued. [twistproof/PREREGISTRATION.md](twistproof/PREREGISTRATION.md) |
+| **twistproof v1** | Do the lemmas of the proof draft hold, and does the zigzag certify for N up to 4 x 10^12? | Graded: UNVALIDATED (no interval arithmetic). [GRADING](results/twistproof-v1/GRADING.md) |
+| **twistproof v2** | The same with interval arithmetic, plus: does the second-window law behind Proposition 6 hold for five and six rings? | Pre-registered, queued. [twistproof/v2/PREREGISTRATION.md](twistproof/v2/PREREGISTRATION.md) |
 
 ## Background (credit)
 
@@ -78,12 +88,13 @@ lemma and certifies the construction with interval arithmetic up to N = 4 x 10^1
 - `multiring/`: the multiring study.
   - `THEORY.md`: the scaled Heisenberg model, the two-ring bound, and the three- and four-ring constructions (hand
     derivation).
-  - `PROOF.md`: the proof draft of liminf N R_N >= 2 pi.
+  - `PROOF.md`: the proof draft of liminf N R_N >= 2 pi, and the conditional five-column extension.
   - `multiring.py`: the scaled-model search; K coaxial twisted rings optimised on the sphere; 50-digit evaluation;
     exact all-pairs integer certificates for N ≤ 4000.
   - `test_multiring.py` and `PREREGISTRATION.md`.
-- `twistproof/`: checks of the proof draft (closed forms, expansions, interval-arithmetic certificates via Lemma 5,
-  brute force, an exact integer certificate). Standard library plus mpmath.
+- `twistproof/`: checks of the proof draft. v1 (closed forms, expansions, Lemma-5 certificates, brute force) is in
+  `twistproof/`; v2 (verified interval atan, exact lattice step, brute force on certified configurations, near-zero
+  direct scans, the five- and six-ring second-window test) is in `twistproof/v2/`. Standard library plus mpmath.
 - `results/<job>/`: complete outputs of each graded job (results.json, tests.txt, stdout.txt, certificates).
 - `check/`: `verify_rows.py`, an independent exact checker of every certificate, and its tests.
 
@@ -94,6 +105,7 @@ Run balltrend: `cd trend && pip install -r requirements.txt && python run_trend.
 Run multiring: `cd multiring && pip install -r requirements.txt && python multiring.py --out-dir out --workers 2`
 (budget 200 minutes).
 
-Run twistproof: `cd twistproof && pip install mpmath && python twistproof.py --out-dir out` (budget 170 minutes).
+Run twistproof v2: `cd twistproof/v2 && pip install mpmath==1.4.1 && python twistproof.py --out-dir out` (budget 170
+minutes).
 
 Re-check every certificate (standard library only): `cd check && python verify_rows.py --out-dir out --cache-dir rows`.

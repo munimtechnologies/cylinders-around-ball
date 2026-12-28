@@ -1,9 +1,14 @@
 # Four twisted rings: liminf N R_N >= 2 pi (proof draft)
 
-By MV2 (Munim, Inc., mv2@munimtech.com), 2026-12-27. Worked out by AI agents working in his name. **Draft: no human
-expert has checked it.** A computation that tests every lemma below and certifies the construction at fixed N
-(`twistproof/`, job twistproof-v1, pre-registered in `twistproof/PREREGISTRATION.md`) was filed when this draft was
-written, and its result is not yet in. Text CC BY 4.0.
+By MV2 (Munim, Inc., mv2@munimtech.com), 2026-12-27, revised 2026-12-28. Worked out by AI agents working in his name.
+**Draft: no human expert has checked it.** Status of the computational checks:
+- twistproof-v1 was graded **UNVALIDATED** (`results/twistproof-v1/GRADING.md`). Its interval arithmetic never ran
+  because mpmath has no `iv.atan`. In 60-digit arithmetic every lemma checked out, and the zigzag certified at every
+  tested size from about 10^4 to 4 x 10^12 lines.
+- twistproof-v2 (`twistproof/v2/PREREGISTRATION.md`) repeats the checks with working interval arithmetic and adds a
+  test aimed at breaking Proposition 6 with five and six rings. Its result is not yet in.
+
+Text CC BY 4.0.
 
 ## Statement
 
@@ -161,15 +166,31 @@ The slopes dY/dX are rho, -rho, rho for neighbours, 0 for (0,2) and (1,3), rho/3
 By Proposition 6, liminf N tau_N / (2 pi) >= 4 c_0 / sigma = 2 cos(psi_0) / (sqrt(1 + rho^2)(1 + eta)). Letting
 psi_0, rho, eta -> 0 gives liminf N tau_N >= 4 pi, and since R_N > tau_N / 2, **liminf N R_N >= 2 pi**. []
 
+## 5. Five columns (conditional; correction of 2026-12-28)
+
+The first version of this draft said that the five-column configuration found by ballmulti-v1 (Part A, scaled density
+K F = 2.365) fails condition (iii). That was wrong: it evaluated (iii) at the normalisation sigma = 1 rather than after
+the Heisenberg rescaling to minimum distance 1 + eta. After rescaling, the slopes are unchanged and sigma =
+(1 + eta)/F = 2.18 at eta = 0.03. Then:
+
+- sum 2|dY/dX| / sigma = 0.862;
+- the minimum of dist(r_jk, sigma Z) / sqrt(1 + (dY/dX)^2) is 1.03;
+- sigma > 1.
+
+These figures come from twistproof-v1 `explore_K5`. As eta -> 0 the union bound tends to 0.888 < 1 while (ii) holds
+with ratio 1 + eta. **If Proposition 6 is correct, it therefore gives liminf N R_N >= 2.365 pi.** We do not claim this
+yet. It rests on the second-window step of Proposition 6, which twistproof-v2 (P6) tests for five and six columns and
+which a separate reader is asked to attack. In 60-digit arithmetic (not interval arithmetic), twistproof-v1 certified
+this configuration at N = 5 x 10^8 and 5 x 10^10 with N tau / (2 pi) = 2.2847 (psi_0 = 0.1, eta = 0.03).
+
 ## What is and is not claimed
 
-- Claimed (draft, unchecked by any human): the theorem above. The step that most needs a careful reader is the list of
-  Taylor expansions in Section 3; job twistproof-v1 checks each of them numerically at lambda = 1e-2 to 1e-7.
-- Separately, Lemma 5 lets a computer certify a given finite configuration exactly with interval arithmetic. The job
-  does that for N up to 4 x 10^12.
-- Not claimed: anything about whether N R_N is bounded. The scaled column model reaches density 2.365 with five
-  columns (ballmulti-v1, Part A). Proposition 6 would turn that into 2.365 pi, but those configurations fail the
-  union-bound condition (iii) as stated. Handling the second windows more cleverly is the next step.
+- Claimed (draft, unchecked by any human): the theorem above (2 pi). The steps that most need a careful reader are the
+  Taylor expansions of Section 3 and the random-shift argument in Proposition 6.
+- Conditional, not claimed: 2.365 pi with five columns (Section 5).
+- Separately, Lemma 5 lets a computer certify a given finite configuration exactly with interval arithmetic.
+  twistproof-v2 does that for N up to 6 x 10^12.
+- Not claimed: anything about whether N R_N is bounded.
 - Prior constructions: the parallel ring (pi), the ring plus one and the pinwheel of Matić, Radoičić and Spomer
   (lower-order gains; 21 pi / 20 in their v1 Corollary 1.8), and the Platonic compounds of Ogievetsky and Shlosman
   (fixed small N). Our finite-N certificates (`results/ballmulti-v1`, re-checked by `results/ballcheck-v1`) already

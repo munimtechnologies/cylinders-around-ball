@@ -1,0 +1,25 @@
+test_interval_selftest (test_twistproof.Certificate.test_interval_selftest) ... FAIL
+test_rational_line (test_twistproof.Certificate.test_rational_line) ... ok
+test_rejects_against_brute_force (test_twistproof.Certificate.test_rejects_against_brute_force) ... ok
+test_rejects_overpacked (test_twistproof.Certificate.test_rejects_overpacked) ... ok
+test_N_matches_direct (test_twistproof.ClosedForms.test_N_matches_direct) ... ok
+test_known_twisted_ring_formula (test_twistproof.ClosedForms.test_known_twisted_ring_formula) ... ok
+test_same_ring (test_twistproof.ClosedForms.test_same_ring) ... ok
+test_zeros_and_factorisation (test_twistproof.ClosedForms.test_zeros_and_factorisation) ... ok
+test_anchor_offsets (test_twistproof.Model.test_anchor_offsets) ... ok
+test_zigzag_half_phases (test_twistproof.Model.test_zigzag_half_phases) ... ok
+
+======================================================================
+FAIL: test_interval_selftest (test_twistproof.Certificate.test_interval_selftest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/work/test_twistproof.py", line 83, in test_interval_selftest
+    self.assertTrue(T.iv_selftest()["ok"])
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.331s
+
+FAILED (failures=1)
+
+exit 1
